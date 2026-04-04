@@ -1,0 +1,33 @@
+# docker-compose.override.yml
+#
+# This file is automatically merged with the root docker-compose.yml by Docker Compose.
+# Use it to add local development overrides without modifying the base file.
+#
+# Uncomment the sections below to enable the desired overrides.
+
+version: "3.9"
+
+services:
+  # backend:
+  #   volumes:
+  #     # Bind-mount source code for hot-reload in development
+  #     - ./backend/src:/app/src
+  #   environment:
+  #     - NODE_ENV=development
+
+  # frontend:
+  #   volumes:
+  #     # Bind-mount source code for hot-reload in development
+  #     - ./frontend/src:/app/src
+  #   environment:
+  #     - NODE_ENV=development
+
+  # postgres:
+  #   ports:
+  #     # Expose PostgreSQL to the host for direct DB client access
+  #     - "5432:5432"
+
+  # redis:
+  #   ports:
+  #     # Expose Redis to the host for direct inspection (redis-cli)
+  #     - "6379:6379"
