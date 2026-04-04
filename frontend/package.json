@@ -12,7 +12,14 @@
     "format:check": "prettier --check \"src/**/*.{ts,tsx}\"",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "src/**/*.{ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
   },
   "dependencies": {
     "next": "14.2.5",
@@ -52,6 +59,9 @@
     "@testing-library/jest-dom": "^6.5.0",
     "@testing-library/user-event": "^14.5.2",
     "jsdom": "^25.0.1",
-    "msw": "^2.4.9"
+    "msw": "^2.4.9",
+    "husky": "^9.1.6",
+    "lint-staged": "^15.2.10",
+    "@vitejs/plugin-react": "^4.3.1"
   }
 }
