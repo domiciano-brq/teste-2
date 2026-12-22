@@ -1,0 +1,12 @@
+{
+  "name": "boleto-validador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Validador de linha digitável de boleto (bancário e arrecadação)",
+  "scripts": {
+    "test": "node --test test/boleto.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
