@@ -1,0 +1,12 @@
+{
+  "name": "validar-cpf-cnpj",
+  "version": "1.0.0",
+  "private": true,
+  "main": "validar.js",
+  "scripts": {
+    "test": "node --test test/validar.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
